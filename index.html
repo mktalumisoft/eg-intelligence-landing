@@ -1,0 +1,531 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EG Intelligence · IA para orçar, vender e comprar esquadrias</title>
+<meta name="description" content="Inteligência artificial para a indústria de esquadrias: a lista de esquadrias sai do PDF da obra, o cliente vê a esquadria na foto da casa dele e as propostas de fornecedores são comparadas item a item. No navegador, sem instalar nada.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="EG Intelligence · IA para orçar, vender e comprar esquadrias">
+<meta property="og:description" content="Menos digitação, mais obra fechada. Seis ferramentas de IA para quem fabrica, revende, instala ou compra esquadrias. Você escolhe o plano pelas que vai usar.">
+<meta property="og:image" content="https://mktalumisoft.github.io/eg-intelligence-landing/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/Roboto-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/prints/poster-hero.webp?v=8" fetchpriority="high">
+<link rel="stylesheet" href="css/style.css?v=8">
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="nav" id="nav">
+  <div class="wrap nav__in">
+    <a class="nav__brand" href="#topo" aria-label="EG Intelligence, início">
+      <img src="assets/eg-intelligence-colorido.webp" alt="EG Intelligence" width="188" height="24">
+    </a>
+    <nav class="nav__links" aria-label="Atalhos da página">
+      <a href="#orcar">Orçar</a>
+      <a href="#vender">Vender</a>
+      <a href="#comprar">Comprar</a>
+      <a href="#creditos">Créditos</a>
+      <a href="#planos">Planos</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+    <a class="nav__login" href="#" data-access aria-label="Entrar na plataforma">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M14 4h4a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-4M10 16l4-4-4-4M14 12H4"/></svg>
+      <span>Entrar</span>
+    </a>
+    <a class="btn btn--nav" href="#" data-whats data-msg="Olá! Vim pelo site do EG Intelligence e quero agendar uma demonstração com um projeto meu. Minha empresa é: ">Agendar demonstração</a>
+  </div>
+</header>
+
+<main id="topo">
+
+<!-- HERO -->
+<section class="hero hero--product">
+  <div class="hero__glow" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="wrap hero__in">
+    <div class="hero__copy">
+      <p class="kicker hero__kicker"><span class="spark" aria-hidden="true"></span>Inteligência artificial para a indústria de esquadrias</p>
+      <h1><span class="ln"><span>Menos digitação.</span></span><span class="ln"><span>Mais obra fechada.</span></span></h1>
+      <p class="hero__lead">IA para orçar, vender e comprar esquadrias. Ela lê o PDF da obra e monta a lista, coloca a janela na foto da casa do cliente e compara as propostas dos fornecedores item a item. Sua equipe confere e decide. Direto no navegador.</p>
+      <div class="hero__cta">
+        <a class="btn btn--primary" href="#" data-whats data-msg="Olá! Vim pelo site do EG Intelligence e quero agendar uma demonstração com um projeto meu. Minha empresa é: ">Ver com um projeto meu
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn btn--ghost" href="#ferramentas">
+          Conhecer as ferramentas
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M12 5v14M6 13l6 6 6-6"/></svg>
+        </a>
+      </div>
+      <p class="hero__help">Já é cliente? <a href="#" data-access>Entrar na plataforma</a></p>
+    </div>
+
+    <div class="hero__stage" id="heroStage">
+      <div class="hero__tabs" role="group" aria-label="Pular para uma ferramenta no vídeo">
+        <button type="button" data-t="0" class="on"><span class="hero__bar"><i></i></span><b>Catálogos</b><small>Transforma o catálogo do fabricante em base de perfis</small></button>
+        <button type="button" data-t="5.4"><span class="hero__bar"><i></i></span><b>L.I.P</b><small>Lê o PDF da obra e monta a lista de esquadrias</small></button>
+        <button type="button" data-t="11.5"><span class="hero__bar"><i></i></span><b>Croqui Render</b><small>Transforma o croqui em imagem fotorrealista</small></button>
+        <button type="button" data-t="15.9"><span class="hero__bar"><i></i></span><b>Vão / Fachada</b><small>Coloca a esquadria na foto da obra do cliente</small></button>
+        <button type="button" data-t="20.5"><span class="hero__bar"><i></i></span><b>Equalizador</b><small>Compara as propostas dos fornecedores item a item</small></button>
+        <button type="button" data-t="agent"><span class="hero__bar"><i></i></span><b>Agentes IA</b><small>Atende o cliente no WhatsApp a qualquer hora</small></button>
+      </div>
+      <figure class="screen hero__screen">
+        <div class="screen__bar" aria-hidden="true"><i></i><i></i><i></i><span>intelligence.esquadgroup.com.br</span></div>
+        <video class="hero__video" id="heroVideo" muted playsinline autoplay preload="auto" width="1580" height="774"
+               poster="img/prints/poster-hero.webp?v=8" data-src-m="video/hero-m.mp4?v=9" data-poster-m="img/prints/poster-hero-m.webp?v=8"
+               aria-label="Gravação da plataforma EG Intelligence: um catálogo lido pela IA, a lista de esquadrias do L.I.P, um render do Croqui Render, uma fachada do Vão / Fachada e o ranking do Equalizador">
+          <source src="video/hero.mp4?v=9" type="video/mp4">
+        </video>
+        <button class="pause" type="button" aria-pressed="false" aria-label="Pausar vídeo"><i></i></button>
+        <div class="hero__agent" id="heroAgent" aria-hidden="true">
+          <div class="hero__chat">
+            <div class="chat__top"><span class="chat__avatar">EG</span><span><b>Agente de vendas</b><small>responde na hora</small></span><span class="chat__time">22:14</span></div>
+            <div class="hero__msgs">
+              <p class="msg msg--in">Boa noite! Vocês fazem janela de correr preta? Preciso de 3 para o quarto.</p>
+              <p class="msg msg--out">Boa noite! Fazemos sim, com vidro comum ou laminado. Qual a medida de cada vão e em qual cidade é a obra?</p>
+              <p class="msg msg--in">1,50 x 1,20. É em Sorocaba.</p>
+              <p class="msg msg--out">Anotado: 3 janelas de correr pretas de 1,50 x 1,20 m, em Sorocaba. Amanhã cedo um consultor te chama com o orçamento.</p>
+            </div>
+            <p class="chat__note">Exemplo ilustrativo de conversa.</p>
+          </div>
+        </div>
+      </figure>
+
+    </div>
+  </div>
+</section>
+
+<div id="conteudo"></div>
+
+<!-- A DOR -->
+<section class="sec" id="dor">
+  <div class="wrap wrap--mid center">
+    <p class="kicker">Antes de tudo, uma pergunta</p>
+    <p class="statement" id="statement">Quanto tempo a sua equipe gastou esta semana digitando lista de esquadrias e comparando proposta?</p>
+  </div>
+  <div class="wrap">
+    <ul class="pains" aria-label="Onde o tempo vai embora">
+      <li><b>2 a 4 h</b><span>para montar a lista de esquadrias de um projeto, prancha por prancha.</span><em class="pains__after">Com o L.I.P: minutos para revisar.</em></li>
+      <li><b>4 a 8 h</b><span>de planilha para comparar as propostas de três fornecedores.</span><em class="pains__after">Com o Equalizador: uma tabela só, item a item.</em></li>
+      <li><b>Dias</b><span>esperando um render terceirizado, quando ele existe.</span><em class="pains__after">Com o Croqui Render: cerca de um minuto.</em></li>
+      <li><b>0</b><span>respostas para o cliente que chamou no WhatsApp às 22h.</span><em class="pains__after">Com os Agentes IA: resposta na hora.</em></li>
+    </ul>
+    <p class="pains__note">O EG Intelligence não substitui o seu ERP nem o seu orçamentista. Ele tira o trabalho repetitivo da frente da equipe, que fica com o que precisa de gente: conferir, negociar e vender.</p>
+  </div>
+</section>
+
+<!-- PARA QUEM É + COMO AS FERRAMENTAS SE LIGAM -->
+<section class="sec sec--mist" id="ferramentas">
+  <div class="wrap">
+    <div class="head head--center">
+      <p class="kicker">Seis ferramentas, uma plataforma</p>
+      <h2>Comece pela dor que mais aperta.</h2>
+    </div>
+    <div class="paths">
+      <a class="path" href="#orcar">
+        <span class="path__tag">Orçar</span>
+        <b>Fábrica e serralheria</b>
+        <span>Orçamento lento, base de produtos desatualizada, pouca gente para digitar.</span>
+        <em>L.I.P e Catálogos</em>
+      </a>
+      <a class="path" href="#vender">
+        <span class="path__tag">Vender</span>
+        <b>Revenda, loja e instalador</b>
+        <span>Cliente que não consegue imaginar a esquadria e lead que chama fora do horário.</span>
+        <em>Croqui Render, Vão / Fachada e Agentes IA</em>
+      </a>
+      <a class="path" href="#comprar">
+        <span class="path__tag">Comprar</span>
+        <b>Construtora e incorporadora</b>
+        <span>Propostas difíceis de comparar e o risco de descobrir o erro só na obra.</span>
+        <em>Equalizador</em>
+      </a>
+    </div>
+
+    <div class="cycle">
+      <h3 class="cycle__title"><span class="kicker">Uma ferramenta alimenta a outra</span>Para quem fabrica e vende: do primeiro contato à proposta com imagem.</h3>
+      <ol class="flow">
+        <li><span>1</span><b>Agentes IA</b>atendem o cliente no WhatsApp, a qualquer hora, e recebem o projeto.</li>
+        <li><span>2</span><b>L.I.P</b>transforma o PDF da obra na lista de esquadrias.</li>
+        <li><span>3</span><b>Catálogos</b>traz o código e o peso de cada perfil para o orçamento.</li>
+        <li><span>4</span><b>Croqui Render e Vão / Fachada</b>colocam a imagem na proposta.</li>
+      </ol>
+      <p class="flow__base"><b>Para quem compra:</b> a mesma lista do L.I.P vira o escopo do Equalizador. E os Alumicoins registram quanto cada operação custou.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ORÇAR -->
+<section class="sec" id="orcar">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Orçar</p>
+      <h2>Do PDF à lista de esquadrias. Do catálogo à base de produtos. Sem digitar.</h2>
+    </div>
+
+    <article class="wide" id="lip">
+      <figure class="screen">
+        <div class="screen__bar" aria-hidden="true"><i></i><i></i><i></i><span>L.I.P</span></div>
+        <video class="loop" muted loop playsinline preload="none" width="1580" height="774"
+               data-src="video/lip.mp4?v=4" data-src-m="video/lip-m.mp4?v=4"
+               data-poster="img/prints/poster-lip.webp?v=4" data-poster-m="img/prints/poster-lip-m.webp?v=4"
+               aria-label="Gravação da plataforma: a tabela de esquadrias extraída do PDF rolando e a busca filtrando as varandas"></video>
+        <button class="pause" type="button" aria-pressed="false" aria-label="Pausar vídeo"><i></i></button>
+      </figure>
+      <div class="wide__txt">
+        <div>
+          <p class="tool"><span class="tool__dot"></span>L.I.P · Leitor e Importador de Projetos</p>
+          <h3>O orçamentista confere. A IA digita.</h3>
+          <p>A IA lê as pranchas, a tabela de caixilhos e as notas do PDF da obra e, em minutos, entrega cada esquadria com código, tipo, quantidade, medidas e localização, pronta para revisar.</p>
+          <a class="link" href="#" data-whats data-msg="Olá! Vim pelo site e quero ver o L.I.P lendo um projeto em PDF meu. Somos uma (fábrica / serralheria / revenda): ">Ver com um projeto meu <span aria-hidden="true">→</span></a>
+        </div>
+        <ul class="ticks">
+          <li>Avisa onde olhar: esquadria cancelada na prancha, leitura incompleta, tabela que não bate com o desenho.</li>
+          <li>Edição direto na tabela, com salvamento automático.</li>
+          <li>Excel e relatório em PDF, e a aprovação fica registrada com o nome de quem conferiu.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="feature feature--rev" id="catalogos">
+      <div class="feature__media">
+        <figure class="screen">
+          <div class="screen__bar" aria-hidden="true"><i></i><i></i><i></i><span>Catálogos</span></div>
+          <video class="loop loop--43" muted loop playsinline preload="none" width="1140" height="800"
+                 data-src="video/catalogos.mp4?v=4" data-src-m="video/catalogos-m.mp4?v=4"
+               data-poster="img/prints/poster-catalogos.webp?v=4" data-poster-m="img/prints/poster-catalogos-m.webp?v=4"
+                 aria-label="Gravação da plataforma: um catálogo lido pela IA, com as abas de perfis, componentes e tipologias"></video>
+          <button class="pause" type="button" aria-pressed="false" aria-label="Pausar vídeo"><i></i></button>
+        </figure>
+      </div>
+      <div class="feature__txt">
+        <p class="tool"><span class="tool__dot"></span>Catálogos</p>
+        <h3>Mande o PDF do catálogo. A equipe passa a pesquisar a linha nova pelo código, sem ninguém digitar.</h3>
+        <p>Um catálogo de mais de 100 páginas vira uma base de perfis, componentes e tipologias, com o peso por metro e a página de origem de cada item. Lê até catálogo escaneado, desde que esteja nítido.</p>
+        <ul class="ticks">
+          <li>Três abas iguais para todo fabricante: perfis, componentes e tipologias.</li>
+          <li>Cada item conferido lado a lado com o PDF original.</li>
+          <li>A base é sua: exporte em Excel para o seu orçamento ou ERP.</li>
+        </ul>
+        <a class="link" href="#" data-whats data-msg="Olá! Vim pelo site e quero ver o Catálogos com o catálogo de um fabricante que eu uso. O fabricante é: ">Ver com um catálogo meu <span aria-hidden="true">→</span></a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<aside class="strip" aria-label="Agendar demonstração">
+  <div class="wrap strip__in">
+    <p><b>Tem um PDF de obra na mesa?</b> Mostramos a lista de esquadrias saindo dele, ao vivo.</p>
+    <a class="btn btn--primary" href="#" data-whats data-msg="Olá! Vim pelo site do EG Intelligence e quero agendar uma demonstração com um projeto meu. Minha empresa é: ">Agendar demonstração</a>
+  </div>
+</aside>
+
+<!-- VENDER -->
+<section class="sec sec--mist" id="vender">
+  <div class="wrap">
+    <div class="head head--center">
+      <p class="kicker">Vender</p>
+      <h2>O cliente fecha com quem mostra primeiro.</h2>
+      <p class="lead">Tire a foto da obra na visita e mostre a casa do cliente com as esquadrias que você está orçando antes de ir embora.</p>
+    </div>
+
+    <figure class="compare" id="cmpFachada" style="--pos:50%">
+      <img class="compare__a" src="img/fachada-antes.webp?v=3" alt="Sobrado em construção com seis vãos abertos" width="1189" height="812" loading="lazy" decoding="async">
+      <img class="compare__b" src="img/fachada-depois.webp?v=3" alt="O mesmo sobrado com janelas de correr pretas, porta de correr de vidro e porta de entrada preta, geradas pelo Vão / Fachada" width="1189" height="812" loading="lazy" decoding="async">
+      <span class="compare__lbl compare__lbl--a">Foto da obra</span>
+      <span class="compare__lbl compare__lbl--b">Gerada no Vão / Fachada</span>
+      <span class="compare__handle"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span>
+      <input class="compare__range" type="range" min="0" max="100" step="5" value="50" aria-label="Comparar a foto da obra com a fachada gerada" aria-valuetext="Metade foto da obra, metade fachada gerada">
+    </figure>
+    <ol class="compare__steps" aria-label="Como funciona o Vão / Fachada">
+      <li><span><b>Foto</b> tirada com o celular</span></li>
+      <li><span><b>Vãos</b> detectados pela IA</span></li>
+      <li><span><b>Produto</b>, cor e vidro de cada vão</span></li>
+      <li><span><b>Resultado</b> para mandar ao cliente</span></li>
+    </ol>
+
+    <article class="feature" id="vao">
+      <div class="feature__media">
+        <img class="photo" src="img/foto-obra.webp" alt="Vendedor mostra no tablet, a um casal, a fachada da casa deles com as esquadrias instaladas, em frente à obra" width="1400" height="930" loading="lazy" decoding="async">
+      </div>
+      <div class="feature__txt">
+        <p class="tool"><span class="tool__dot"></span>Vão / Fachada</p>
+        <h3>Não é uma janela bonita numa casa qualquer. É a janela que você está orçando, na casa do cliente.</h3>
+        <p>No modo Fachada, a IA encontra sozinha até 10 vãos na foto. Você escolhe o produto, a cor e o vidro de cada um, e aplica de uma vez em todos os vãos do mesmo tipo. Para um vão só, basta a foto do vão e a do produto.</p>
+        <ul class="ticks">
+          <li>A foto do celular basta. A imagem sai ainda na visita.</li>
+          <li>Ver a obra pronta tira a insegurança e encurta a negociação.</li>
+          <li>Disponível no plano Completo.</li>
+        </ul>
+        <a class="link" href="#" data-whats data-msg="Olá! Vim pelo site e quero ver o Vão / Fachada com a foto de uma obra minha. Posso mandar a foto aqui?">Ver com a foto de uma obra <span aria-hidden="true">→</span></a>
+      </div>
+    </article>
+
+    <article class="feature feature--rev" id="croqui">
+      <div class="feature__media">
+        <figure class="compare compare--sm" id="cmpCroqui" style="--pos:50%">
+          <img class="compare__a" src="img/croqui-antes.webp" alt="Croqui técnico da janela J01, de correr com 2 folhas, 1500 por 1200 mm" width="794" height="654" loading="lazy" decoding="async">
+          <img class="compare__b" src="img/croqui-render.webp" alt="Render fotorrealista da mesma janela, com perfil preto e vidro laminado, gerado pelo Croqui Render" width="794" height="654" loading="lazy" decoding="async">
+          <span class="compare__lbl compare__lbl--a">Croqui enviado</span>
+          <span class="compare__lbl compare__lbl--b">Render gerado</span>
+          <span class="compare__handle"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span>
+          <input class="compare__range" type="range" min="0" max="100" step="5" value="50" aria-label="Comparar o croqui com o render" aria-valuetext="Metade croqui, metade render" data-a="croqui" data-b="render">
+        </figure>
+      </div>
+      <div class="feature__txt">
+        <p class="tool"><span class="tool__dot"></span>Croqui Render</p>
+        <h3>Do croqui à imagem fotorrealista, em cerca de um minuto.</h3>
+        <p>Informe medida, tipo e abertura, escolha a cor pelo código RAL, o vidro, o ambiente e a luz. O render respeita medida, número de folhas, abertura, cor e vidro, e o cliente escolhe a cor vendo a esquadria no ambiente, não numa amostra de 5 centímetros.</p>
+        <ul class="ticks">
+          <li>Variações em preto, branco, bronze, champanhe ou qualquer cor RAL.</li>
+          <li>Sem render terceirizado, sem esperar dias e sem pagar estúdio por imagem.</li>
+          <li>Galeria da empresa para reaproveitar nas propostas e nas redes.</li>
+        </ul>
+        <a class="link" href="#" data-whats data-msg="Olá! Vim pelo site e quero ver o Croqui Render com um croqui meu. Posso mandar o croqui aqui?">Ver com um croqui meu <span aria-hidden="true">→</span></a>
+      </div>
+    </article>
+
+
+    <div class="duo-screens" aria-label="Croqui Render e Vão / Fachada na plataforma">
+      <figure class="screen">
+        <div class="screen__bar" aria-hidden="true"><i></i><i></i><i></i><span>Croqui Render</span></div>
+        <video class="loop" muted loop playsinline preload="none" width="1580" height="774"
+               data-src="video/croqui.mp4?v=4" data-src-m="video/croqui-m.mp4?v=4"
+               data-poster="img/prints/poster-croqui.webp?v=4" data-poster-m="img/prints/poster-croqui-m.webp?v=4"
+               aria-label="Gravação da plataforma: a galeria do Croqui Render e um render aberto com os parâmetros usados"></video>
+        <button class="pause" type="button" aria-pressed="false" aria-label="Pausar vídeo"><i></i></button>
+        <figcaption>Galeria de renders da empresa</figcaption>
+      </figure>
+      <figure class="screen">
+        <div class="screen__bar" aria-hidden="true"><i></i><i></i><i></i><span>Vão / Fachada</span></div>
+        <video class="loop" muted loop playsinline preload="none" width="1580" height="774"
+               data-src="video/fachada.mp4?v=4" data-src-m="video/fachada-m.mp4?v=4"
+               data-poster="img/prints/poster-fachada.webp?v=4" data-poster-m="img/prints/poster-fachada-m.webp?v=4"
+               aria-label="Gravação da plataforma: a galeria do Vão / Fachada e a fachada pronta com os parâmetros usados"></video>
+        <button class="pause" type="button" aria-pressed="false" aria-label="Pausar vídeo"><i></i></button>
+        <figcaption>Fachadas geradas a partir da foto da obra</figcaption>
+      </figure>
+    </div>
+
+    <article class="agents" id="agentes">
+      <div class="chat" aria-label="Exemplo de conversa com um agente de vendas no WhatsApp">
+        <div class="chat__top"><span class="chat__avatar" aria-hidden="true">EG</span><span><b>Agente de vendas</b><small>responde na hora</small></span><span class="chat__time">22:14</span></div>
+        <div class="chat__body" id="chatBody">
+          <p class="msg msg--in">Boa noite! Vocês fazem janela de correr preta? Preciso de 3 para o quarto.</p>
+          <p class="msg msg--out">Boa noite! Fazemos sim, com vidro comum ou laminado. Qual a medida de cada vão e em qual cidade é a obra?</p>
+          <p class="msg msg--in">1,50 x 1,20. É em Sorocaba.</p>
+          <p class="msg msg--out">Anotado: 3 janelas de correr pretas de 1,50 x 1,20 m, em Sorocaba. Amanhã cedo um consultor te chama com o orçamento. Posso confirmar este número?</p>
+        </div>
+        <p class="chat__note">Exemplo ilustrativo de conversa.</p>
+      </div>
+      <div class="agents__txt">
+        <p class="tool"><span class="tool__dot"></span>Agentes IA</p>
+        <h3>O cliente chama às 22h e recebe resposta na hora.</h3>
+        <p>O agente atende no WhatsApp e no chat do site com o tom de voz da sua empresa, e só responde com base no que você ensinou: linhas, prazos, garantias e cores. Nenhum contato fica sem resposta, e o vendedor recebe o cliente já com produto, medida e cidade.</p>
+        <ul class="ticks">
+          <li>Modelos de vendas, assistência técnica e RH, ou agentes prontos para esquadrias.</li>
+          <li>Quando o cliente pede uma pessoa ou parece insatisfeito, a sua equipe é chamada na hora.</li>
+          <li>Contratado à parte, cobrado pelo uso em Alumicoins.</li>
+        </ul>
+        <a class="link" href="#" data-whats data-msg="Olá! Vim pelo site e quero um agente de IA atendendo o WhatsApp da minha empresa. Recebemos mais ou menos ___ contatos por dia.">Quero um agente na minha empresa <span aria-hidden="true">→</span></a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<aside class="strip" aria-label="Agendar demonstração">
+  <div class="wrap strip__in">
+    <p><b>Tem a foto de uma obra no celular?</b> Mandamos de volta a fachada com as esquadrias que você vende.</p>
+    <a class="btn btn--primary" href="#" data-whats data-msg="Olá! Vim pelo site do EG Intelligence e quero agendar uma demonstração com a foto de uma obra minha.">Agendar demonstração</a>
+  </div>
+</aside>
+
+<!-- COMPRAR -->
+<section class="sec sec--dark" id="comprar">
+  <div class="glow" aria-hidden="true"><i></i><i></i></div>
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker kicker--light">Comprar</p>
+      <h2>A proposta mais barata nem sempre é a mais barata.</h2>
+      <p class="lead">Num teste com três propostas, a mais barata tinha deixado a porta de entrada de fora e reduzido a altura de uma janela. Equalizada, ela passou de R$ 16.520 para R$ 19.220. O Equalizador mostrou as duas coisas antes da compra.</p>
+    </div>
+    <figure class="screen screen--dark screen--wide">
+      <div class="screen__bar" aria-hidden="true"><i></i><i></i><i></i><span>Equalizador</span></div>
+      <video class="loop" muted loop playsinline preload="none" width="1580" height="774"
+             data-src="video/equalizador.mp4?v=4" data-src-m="video/equalizador-m.mp4?v=4"
+               data-poster="img/prints/poster-equalizador.webp?v=4" data-poster-m="img/prints/poster-equalizador-m.webp?v=4"
+             aria-label="Gravação da plataforma: divergências de um item, equalização lado a lado e ranking de fornecedores"></video>
+      <button class="pause" type="button" aria-pressed="false" aria-label="Pausar vídeo"><i></i></button>
+    </figure>
+
+    <div class="eq">
+      <div class="eq__txt">
+        <p class="tool tool--light"><span class="tool__dot"></span>Equalizador</p>
+        <h3>Três propostas em PDF, com códigos diferentes, viram uma tabela só, item a item.</h3>
+        <p>Defina o escopo por Excel, CSV ou pelo PDF do memorial e envie as propostas. Cada diferença de vidro, medida, tipologia, acabamento ou acessório vira uma divergência classificada como crítica, média ou baixa.</p>
+        <ul class="ticks ticks--light">
+          <li>Avisa quando um fornecedor deixou item sem cotar e recalcula o total equalizado.</li>
+          <li>Vidro float onde o escopo pede laminado vira divergência crítica, com o item e a proposta apontados.</li>
+          <li>O ranking pesa técnica, preço e confiança. O parecer explica qual escolher e por quê.</li>
+          <li>Parecer técnico com riscos, recomendação e pontos para o contrato.</li>
+        </ul>
+        <div class="engineer">
+          <img src="img/prints/eq-engenheiro.webp" alt="Chat Engenheiro IA respondendo ao pedido de comparar os preços das propostas" width="440" height="638" loading="lazy" decoding="async">
+          <p><b>Pergunte ao Engenheiro IA.</b> Ele conhece o escopo, as propostas e as divergências. Peça para comparar preços, explicar uma divergência ou sugerir o que negociar.</p>
+        </div>
+        <a class="btn btn--lime" href="#" data-whats data-msg="Olá! Vim pelo site e quero ver o Equalizador com propostas de uma obra minha. São ___ fornecedores.">Ver com uma cotação minha
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+      <figure class="eq__media">
+        <img class="photo" src="img/foto-compras.webp" alt="Engenheira de compras aponta para o ranking de fornecedores no notebook, ao lado do gerente de obra, com propostas impressas na mesa" width="1400" height="930" loading="lazy" decoding="async">
+        <figcaption class="quote"><b>R$ 16.520 → R$ 19.220.</b> O total da proposta mais barata depois de equalizada, num teste com propostas de exemplo. Os números variam de obra para obra.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- CRÉDITOS -->
+<section class="sec sec--mist" id="creditos">
+  <div class="wrap credits">
+    <div class="credits__txt">
+      <p class="kicker">Créditos · Alumicoins</p>
+      <h2>A assinatura libera as ferramentas. A IA você paga pelo que usar, e sabe o custo antes.</h2>
+      <p class="lead">Cada processamento consome Alumicoins (AC). Você vê o custo antes de cada operação e acompanha o saldo na carteira.</p>
+      <ul class="rules">
+        <li><b>Custo na tela antes de rodar.</b> Se sair mais barato que o estimado, a diferença volta para a carteira.</li>
+        <li><b>Bônus em todo ciclo.</b> Cada plano credita Alumicoins a cada ciclo, usados antes do saldo comprado.</li>
+        <li><b>Aviso antes de faltar.</b> Aviso por e-mail quando o saldo chega ao limite que você escolher. A carteira mostra até quando ele dura no ritmo atual. Recarga por PIX ou cartão.</li>
+        <li><b>Repetir não cobra.</b> Enviar de novo o mesmo PDF traz o resultado do histórico, sem novo débito. Reprocessar com correções é uma nova análise.</li>
+      </ul>
+    </div>
+    <figure class="screen credits__media">
+      <div class="screen__bar" aria-hidden="true"><i></i><i></i><i></i><span>Meus créditos</span></div>
+      <img src="img/prints/carteira.webp" alt="Tela Meus créditos com 96% restantes, previsão de duração e o botão Recarregar créditos" width="608" height="312" loading="lazy" decoding="async">
+    </figure>
+  </div>
+</section>
+
+<!-- PLANOS -->
+<section class="sec" id="planos">
+  <div class="wrap">
+    <div class="head head--center">
+      <p class="kicker">Planos</p>
+      <h2>Escolha pelas ferramentas que a sua equipe vai usar.</h2>
+      <p class="lead">Mensais ou anuais (o anual sai cerca de 16% mais barato). O comercial monta a proposta para o tamanho da sua operação.</p>
+    </div>
+    <div class="plans">
+      <article class="plan">
+        <h3>Essencial</h3>
+        <p class="plan__for">Para quem precisa orçar mais rápido.</p>
+        <a class="btn btn--line" href="#" data-whats data-msg="Olá! Vim pelo site e quero uma proposta do plano Essencial do EG Intelligence. Somos ___ pessoas no orçamento.">Pedir proposta</a>
+        <ul class="ticks"><li>L.I.P</li><li>Catálogos</li><li>Bônus de Alumicoins por ciclo</li></ul>
+      </article>
+      <article class="plan plan--rec">
+        <p class="plan__badge">Recomendado</p>
+        <h3>Profissional</h3>
+        <p class="plan__for">Para quem orça, apresenta ao cliente e compra.</p>
+        <a class="btn btn--primary" href="#" data-whats data-msg="Olá! Vim pelo site e quero uma proposta do plano Profissional do EG Intelligence. Somos ___ pessoas no orçamento.">Pedir proposta</a>
+        <ul class="ticks"><li>L.I.P e Catálogos</li><li>Croqui Render</li><li>Equalizador</li><li>Bônus de Alumicoins por ciclo</li></ul>
+      </article>
+      <article class="plan">
+        <h3>Completo</h3>
+        <p class="plan__for">Para a operação inteira, com atendimento prioritário.</p>
+        <a class="btn btn--line" href="#" data-whats data-msg="Olá! Vim pelo site e quero uma proposta do plano Completo do EG Intelligence. Somos ___ pessoas no orçamento.">Pedir proposta</a>
+        <ul class="ticks"><li>L.I.P e Catálogos</li><li>Croqui Render e Equalizador</li><li>Vão / Fachada</li><li>Suporte prioritário</li><li>Bônus de Alumicoins por ciclo</li></ul>
+      </article>
+    </div>
+    <p class="note">Agentes IA, canais e API são contratados à parte e cobrados pelo consumo de Alumicoins.</p>
+  </div>
+</section>
+
+<!-- SEGURANÇA, EQUIPE, INTEGRAÇÃO -->
+<section class="sec sec--mist sec--tight" id="seguranca" aria-labelledby="segH">
+  <h2 class="sr-only" id="segH">Segurança, equipe e integração</h2>
+  <div class="wrap">
+    <div class="trio">
+      <article class="card">
+        <svg class="card__ico" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M12 3l8 3v6c0 4.6-3.3 8.2-8 9-4.7-.8-8-4.4-8-9V6z"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M8.5 12l2.4 2.4 4.6-4.8"/></svg>
+        <h3>Seus dados são seus</h3>
+        <p>Dados isolados por empresa e nunca usados para treinar IA. Hospedagem na Microsoft Azure, com criptografia, teste de invasão externo e auditoria OWASP em julho de 2026.</p>
+      </article>
+      <article class="card">
+        <svg class="card__ico" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><circle cx="9" cy="8" r="3.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M3 19c.6-3.3 3-5 6-5s5.4 1.7 6 5M16 5.2a3 3 0 0 1 0 5.6M18 14.4c1.6.6 2.7 2 3 4.6"/></svg>
+        <h3>A equipe entra por convite</h3>
+        <p>Cada pessoa com o próprio e-mail, nos papéis de proprietário, administrador ou membro. Você escolhe que menus cada papel vê, e as ações administrativas ficam registradas.</p>
+      </article>
+      <article class="card">
+        <svg class="card__ico" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg>
+        <h3>Conversa com o seu sistema</h3>
+        <p>Os resultados entram no seu ERP por Excel, PDF ou API. A API Pública cobre render, catálogo, L.I.P e detecção de vãos, e avisa por webhook quando cada tarefa termina.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- DÚVIDAS -->
+<section class="sec" id="duvidas">
+  <div class="wrap wrap--mid">
+    <div class="head head--center">
+      <p class="kicker">Dúvidas</p>
+      <h2>O que perguntam antes de contratar.</h2>
+    </div>
+    <div class="faq">
+      <details><summary>A IA substitui o meu orçamentista?</summary><p>Não. Ela faz a digitação para ele fazer o que importa, que é conferir e precificar. Tudo o que a IA entrega é revisável e editável antes de exportar, e a aprovação fica registrada.</p></details>
+      <details><summary>E se a IA errar?</summary><p>Ela vai errar às vezes, e a plataforma foi feita para isso. O L.I.P marca em vermelho e amarelo o que precisa de conferência, como tabela que não bate com o desenho ou leitura incompleta. O Catálogos abre o PDF original ao lado de cada item. O Equalizador mostra cada divergência para você decidir. Nada vai para o orçamento sem passar pelos olhos da sua equipe.</p></details>
+      <details><summary>Como a minha empresa começa?</summary><p>Pela demonstração, com um trabalho real seu. Depois, o comercial monta a proposta com as ferramentas que fazem sentido para a sua operação, a conta da empresa é criada e cada pessoa da equipe entra por convite.</p></details>
+      <details><summary>Preciso instalar alguma coisa?</summary><p>Não. A plataforma roda no navegador, no computador e no celular, sem servidor na sua empresa.</p></details>
+      <details><summary>Quanto custa?</summary><p>Depende das ferramentas e do tamanho da equipe. Você pode começar só com L.I.P e Catálogos (plano Essencial). O anual sai cerca de 16% mais barato, e o uso de IA é cobrado em Alumicoins, com o custo na tela antes de cada operação.</p></details>
+      <details><summary>Os meus projetos e propostas treinam a IA?</summary><p>Não. Os dados ficam isolados por empresa e não são usados para treinar modelos de IA.</p></details>
+      <details><summary>Substitui o meu ERP ou o meu CAD?</summary><p>Não. O EG Intelligence não faz desenho técnico, produção, estoque nem fiscal. Ele entrega listas, bases e imagens que entram no seu sistema por Excel, PDF ou API.</p></details>
+      <details><summary>Como é a demonstração?</summary><p>Com um trabalho real seu: o PDF de uma obra, três propostas para comparar ou a foto de uma obra. Você diz quanto tempo isso leva hoje, a gente roda na plataforma durante a conversa e você vê o resultado e o custo em Alumicoins.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ENCERRAMENTO -->
+<section class="cta" id="contato">
+  <div class="glow" aria-hidden="true"><i></i><i></i></div>
+  <div class="wrap cta__in">
+    <div class="cta__txt">
+      <img src="assets/eg-intelligence-negativo.webp" alt="EG Intelligence" width="280" height="36" class="cta__logo" loading="lazy" decoding="async">
+      <h2>Traga um projeto real que está na sua mesa hoje.</h2>
+      <p>Você conta quanto tempo esse trabalho leva na sua empresa. A gente roda o mesmo arquivo no EG Intelligence, na sua frente, e você compara.</p>
+    </div>
+    <div class="cta__actions">
+      <a class="btn btn--lime btn--lg" href="#" data-whats data-msg="Olá! Vim pelo site e quero agendar uma demonstração do EG Intelligence com um trabalho real da minha empresa.">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.8-.2 1.5Z"/></svg>
+        Agendar demonstração
+      </a>
+      <a class="btn btn--glass btn--lg" href="#" data-mail>Enviar e-mail</a>
+      <p class="cta__phone">WhatsApp e telefone: (15) 99120-7449<br><a href="#" data-mail data-mail-text>comercial@esquadgroup.com.br</a></p>
+      <p class="cta__phone">Já é cliente? <a href="#" data-access>Entrar na plataforma</a></p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <img src="assets/eg-intelligence-negativo.webp" alt="EG Intelligence" width="188" height="24" loading="lazy" decoding="async">
+    <p>Inteligência artificial para a indústria de esquadrias. Uma iniciativa Esquadgroup.<br>Esquadgroup Soluções e Tecnologia Ltda. · CNPJ 14.807.221/0001-80 · Sorocaba, SP · © 2026</p>
+  </div>
+</footer>
+
+<!-- celular: barra fixa com o CTA principal -->
+<a class="fab" id="fab" href="#" data-whats data-msg="Olá! Vim pelo site do EG Intelligence e quero agendar uma demonstração com um projeto meu. Minha empresa é: ">
+  <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.8-.2 1.5Z"/></svg>
+  Agendar demonstração
+</a>
+
+<script src="js/config.js"></script>
+<script src="js/main.js?v=8" defer></script>
+</body>
+</html>

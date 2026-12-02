@@ -42,7 +42,7 @@
   }
 
   /* ---- revelações ---- */
-  var groups = ['.head', '.pains li', '.pains__note', '.path', '.cycle__title', '.flow li', '.flow__base', '.wide__txt', '.feature__media', '.feature__txt', '.compare', '.compare__steps', '.agents > *', '.strip__in', '.eq__txt', '.eq__media', '.credits__txt', '.credits__media', '.plan', '.card', '.faq details', '.cta__txt', '.cta__actions'];
+  var groups = ['.head', '.pains li', '.pains__note', '.path', '.cycle__title', '.flow li', '.flow__base', '.tsec__head', '.tsec__screen', '.tsec__body > *', '.compare', '.agents__media', '.agents__txt', '.strip__in', '.credits__txt', '.credits__media', '.plan', '.card', '.faq details', '.cta__txt', '.cta__actions'];
   if (hasIO && !reduce) {
     var io = new IntersectionObserver(function (es) {
       es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add(e.target === st ? 'play' : 'in'); io.unobserve(e.target); } });
@@ -221,5 +221,54 @@
       addEventListener('scroll', function () { if (!tk) { tk = true; requestAnimationFrame(tilt); } }, { passive: true });
       addEventListener('resize', tilt); tilt();
     }
+  }
+
+  /* ---- menu Ferramentas (abre no clique, no foco e ao passar o mouse; Esc fecha) ---- */
+  var dd = $('#dd');
+  if (dd) {
+    var ddBtn = $('.dd__btn', dd), ddT, ddHover = 0;
+    function ddSet(open) { dd.classList.toggle('open', open); ddBtn.setAttribute('aria-expanded', open); }
+    ddBtn.addEventListener('click', function () {
+      if (Date.now() - ddHover < 600) { ddSet(true); return; }   /* acabou de abrir pelo mouse: mantém */
+      ddSet(!dd.classList.contains('open'));
+    });
+    if (matchMedia('(hover: hover)').matches) {
+      dd.addEventListener('mouseenter', function () { clearTimeout(ddT); if (!dd.classList.contains('open')) ddHover = Date.now(); ddSet(true); });
+      dd.addEventListener('mouseleave', function () { ddT = setTimeout(function () { ddSet(false); }, 180); });
+    }
+    document.addEventListener('click', function (e) { if (!dd.contains(e.target)) ddSet(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && dd.classList.contains('open')) { ddSet(false); ddBtn.focus(); } });
+    $$('.dd__menu a', dd).forEach(function (a) { a.addEventListener('click', function () { ddSet(false); }); });
+  }
+
+  /* ---- cookies: aviso, preferências e escolha guardada no navegador ---- */
+  var KEY = 'eg-cookies', ck = $('#ck'), ckd = $('#ckd');
+  function readC() { try { return JSON.parse(localStorage.getItem(KEY)); } catch (e) { return null; } }
+  function saveC(an, mk) {
+    var v = { v: 1, necessarios: true, desempenho: !!an, marketing: !!mk, data: new Date().toISOString() };
+    try { localStorage.setItem(KEY, JSON.stringify(v)); } catch (e) {}
+    window.EG_CONSENT = v;
+    document.dispatchEvent(new CustomEvent('eg:consent', { detail: v }));
+    ck.hidden = true; document.body.classList.remove('ck-open');
+    if (ckd.open) ckd.close();
+  }
+  function openPrefs() {
+    var c = readC() || {};
+    $('#ckAnalytics').checked = !!c.desempenho; $('#ckMarketing').checked = !!c.marketing;
+    if (ckd.showModal) ckd.showModal(); else ckd.setAttribute('open', '');
+  }
+  if (ck && ckd) {
+    var cur = readC();
+    window.EG_CONSENT = cur;
+    if (!cur) { ck.hidden = false; document.body.classList.add('ck-open'); }
+    $$('[data-cookie-prefs]').forEach(function (b) { b.addEventListener('click', openPrefs); });
+    $$('[data-cookie]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var a = b.dataset.cookie;
+        if (a === 'accept') saveC(true, true);
+        else if (a === 'reject') saveC(false, false);
+        else saveC($('#ckAnalytics').checked, $('#ckMarketing').checked);
+      });
+    });
   }
 })();

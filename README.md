@@ -21,3 +21,9 @@ Mesma linha da LP do Studio 3D (versão B), com a identidade do EG Intelligence.
 - A página tem `<meta name="robots" content="noindex, nofollow">` por estar em aprovação. Remova ao publicar no domínio final.
 - Troque `og:image` por URL absoluta e inclua `og:url` e `link rel="canonical"` com a URL definitiva.
 - O chat da seção Agentes IA é ilustrativo (a conta de teste não tem o módulo). Substituir por print real quando houver.
+
+## Versão de 02/12/2026
+- Hero com mosaico de pessoas e seis botões, um para cada ferramenta.
+- Seis seções de ferramenta (Catálogos, L.I.P, Croqui Render, Vão / Fachada, Agentes IA, Equalizador), cada uma com vídeo gravado na plataforma.
+- Menu "Ferramentas" no topo, aviso e preferências de cookies (guardados no navegador em `eg-cookies`; o evento `eg:consent` avisa scripts de medição) e links de documentos para `em-construcao.html`.
+- Rodapé com o logo da Esquadgroup.

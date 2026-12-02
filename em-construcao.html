@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Em construção · EG Intelligence</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css?v=10">
+<style>
+  body{min-height:100svh;display:flex;flex-direction:column;background:linear-gradient(180deg,#fff,#f4f7fa)}
+  .uc{flex:1;display:grid;place-items:center;padding:48px 20px}
+  .uc__card{max-width:560px;text-align:center}
+  .uc__card img{margin:0 auto 36px;width:200px;height:auto}
+  .uc__ico{display:grid;place-items:center;width:64px;height:64px;margin:0 auto 22px;border-radius:18px;background:var(--navy);color:var(--lime)}
+  .uc h1{font-size:clamp(30px,4vw,42px);margin-bottom:14px}
+  .uc p{font-size:18px;color:var(--ink-2)}
+  .uc .btn{margin-top:18px}
+  .uc__small{font-size:15px!important;margin-top:22px}
+  .uc__small a{color:var(--blue)}
+</style>
+</head>
+<body>
+<main class="uc">
+  <div class="uc__card">
+    <a href="index.html"><img src="assets/eg-intelligence-colorido.webp" alt="EG Intelligence, voltar para a página inicial" width="188" height="24"></a>
+    <div class="uc__ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5M9 13h6M9 17h4"/></svg></div>
+    <h1 id="ucT">Página em construção</h1>
+    <p id="ucP">Este documento está sendo preparado e será publicado em breve.</p>
+    <a class="btn btn--primary" href="index.html">Voltar para a página inicial</a>
+    <p class="uc__small">Dúvidas sobre privacidade e dados? Escreva para <a href="mailto:comercial@esquadgroup.com.br">comercial@esquadgroup.com.br</a>.</p>
+  </div>
+</main>
+<script>
+  (function () {
+    var docs = {
+      privacidade: ['Política de privacidade', 'A política de privacidade do EG Intelligence está em construção e será publicada em breve.'],
+      termos: ['Termos de uso', 'Os termos de uso do EG Intelligence estão em construção e serão publicados em breve.'],
+      cookies: ['Política de cookies', 'A política de cookies do EG Intelligence está em construção e será publicada em breve. Enquanto isso, você pode mudar as suas preferências de cookies pelo rodapé da página inicial.']
+    };
+    var d = docs[new URLSearchParams(location.search).get('doc')];
+    if (d) {
+      document.title = d[0] + ' · EG Intelligence';
+      document.getElementById('ucT').textContent = d[0];
+      document.getElementById('ucP').textContent = d[1];
+    }
+  })();
+</script>
+</body>
+</html>

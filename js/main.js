@@ -9,6 +9,12 @@
 
   /* ---- links: login, WhatsApp (com mensagem por botão) e e-mail ---- */
   if (CFG.accessUrl) $$('[data-access]').forEach(function (a) { a.href = CFG.accessUrl; });
+  /* "Quero contratar": vai para a página de contratação; o plano escolhido segue em ?plano= */
+  $$('[data-contratar]').forEach(function (a) {
+    var u = CFG.contractUrl || '#';
+    if (u !== '#' && a.dataset.plano) u += (u.indexOf('?') < 0 ? '?' : '&') + 'plano=' + encodeURIComponent(a.dataset.plano);
+    a.href = u;
+  });
   if (CFG.whatsapp) $$('[data-whats]').forEach(function (a) {
     var msg = a.getAttribute('data-msg') || CFG.whatsappMsg || '';
     a.href = 'https://wa.me/' + CFG.whatsapp + (msg ? '?text=' + encodeURIComponent(msg) : '');

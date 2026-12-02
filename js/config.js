@@ -3,6 +3,9 @@
    ============================================================ */
 window.EG_CONFIG = {
 
+  /* Botões "Quero contratar": página de contratação (ainda não existe; enquanto isso, "#") */
+  contractUrl: "#",
+
   /* Botões "Entrar": tela de login da plataforma */
   accessUrl: "https://intelligence.esquadgroup.com.br/login",
 

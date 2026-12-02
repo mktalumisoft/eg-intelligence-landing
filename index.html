@@ -9,7 +9,7 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="EG Intelligence · IA para orçar, vender e comprar esquadrias">
-<meta property="og:description" content="Menos digitação, mais obra fechada. Seis ferramentas de IA para quem fabrica, revende, instala ou compra esquadrias. Você escolhe o plano pelas que vai usar.">
+<meta property="og:description" content="Menos digitação, mais obra fechada. Seis ferramentas de IA para quem fabrica, revende, instala ou compra esquadrias. Todas as ferramentas em todos os planos.">
 <meta property="og:image" content="https://mktalumisoft.github.io/eg-intelligence-landing/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -18,7 +18,7 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/Roboto-Bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/style.css?v=10">
-<link rel="stylesheet" href="css/v4.css?v=10">
+<link rel="stylesheet" href="css/v4.css?v=14">
 </head>
 <body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
@@ -63,7 +63,7 @@
       <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M14 4h4a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-4M10 16l4-4-4-4M14 12H4"/></svg>
       <span>Entrar</span>
     </a>
-    <a class="btn btn--nav" href="#" data-whats data-msg="Olá! Vim pelo site e quero contratar o EG Intelligence. Minha empresa é: ">Quero contratar</a>
+    <a class="btn btn--nav" href="#" data-contratar>Quero contratar</a>
   </div>
 </header>
 
@@ -240,7 +240,7 @@
 <aside class="strip" aria-label="Quero contratar">
   <div class="wrap strip__in">
     <p><b>Tem um PDF de obra na mesa?</b> Mostramos a lista de esquadrias saindo dele, ao vivo.</p>
-    <a class="btn btn--primary" href="#" data-whats data-msg="Olá! Vim pelo site e quero contratar o EG Intelligence. Minha empresa é: ">Quero contratar</a>
+    <a class="btn btn--primary" href="#" data-contratar>Quero contratar</a>
   </div>
 </aside>
 
@@ -304,7 +304,7 @@
       <ul class="ticks">
         <li>A foto do celular basta. A imagem sai ainda na visita.</li>
         <li>Ver a obra pronta tira a insegurança e encurta a negociação.</li>
-        <li>Disponível no plano Completo.</li>
+        <li>Disponível em todos os planos.</li>
       </ul>
     </div>
     <figure class="compare" id="cmpFachada" style="--pos:50%">
@@ -353,7 +353,7 @@
           <li>Modelos de vendas, assistência técnica e RH, ou agentes prontos para esquadrias.</li>
           <li>Quando o cliente pede uma pessoa ou parece insatisfeito, a sua equipe é chamada na hora.</li>
           <li>Conversas, canais e custo do período na aba Resultados.</li>
-          <li>Contratado à parte, cobrado pelo uso em Alumicoins.</li>
+          <li>Disponível em todos os planos, com consumo em Alumicoins.</li>
         </ul>
         <a class="link" href="#" data-whats data-msg="Olá! Vim pelo site e quero um agente de IA atendendo o WhatsApp da minha empresa. Recebemos mais ou menos ___ contatos por dia.">Quero um agente na minha empresa <span aria-hidden="true">→</span></a>
       </div>
@@ -364,7 +364,7 @@
 <aside class="strip" aria-label="Quero contratar">
   <div class="wrap strip__in">
     <p><b>Tem a foto de uma obra no celular?</b> Mandamos de volta a fachada com as esquadrias que você vende.</p>
-    <a class="btn btn--primary" href="#" data-whats data-msg="Olá! Vim pelo site e quero contratar o EG Intelligence. Minha empresa é: ">Quero contratar</a>
+    <a class="btn btn--primary" href="#" data-contratar>Quero contratar</a>
   </div>
 </aside>
 
@@ -419,7 +419,7 @@
       <p class="lead">Cada processamento consome Alumicoins (AC). Você vê o custo antes de cada operação e acompanha o saldo na carteira.</p>
       <ul class="rules">
         <li><b>Custo na tela antes de rodar.</b> Se sair mais barato que o estimado, a diferença volta para a carteira.</li>
-        <li><b>Bônus em todo ciclo.</b> Cada plano credita Alumicoins a cada ciclo, usados antes do saldo comprado.</li>
+        <li><b>Franquia todo mês.</b> Cada plano inclui uma franquia mensal de Alumicoins, renovada a cada ciclo. Precisou de mais, faça uma recarga ou mude de plano.</li>
         <li><b>Aviso antes de faltar.</b> Aviso por e-mail quando o saldo chega ao limite que você escolher. A carteira mostra até quando ele dura no ritmo atual. Recarga por PIX ou cartão.</li>
         <li><b>Repetir não cobra.</b> Enviar de novo o mesmo PDF traz o resultado do histórico, sem novo débito. Reprocessar com correções é uma nova análise.</li>
       </ul>
@@ -436,31 +436,43 @@
   <div class="wrap">
     <div class="head head--center">
       <p class="kicker">Planos</p>
-      <h2>Escolha pelas ferramentas que a sua equipe vai usar.</h2>
-      <p class="lead">Mensais ou anuais (o anual sai cerca de 16% mais barato). O comercial monta a proposta para o tamanho da sua operação.</p>
+      <h2>Todos os recursos em todos os planos.</h2>
+      <p class="lead">Escolha a franquia mensal de Alumicoins que acompanha o ritmo da sua equipe.</p>
     </div>
     <div class="plans">
       <article class="plan">
-        <h3>Essencial</h3>
-        <p class="plan__for">Para quem precisa orçar mais rápido.</p>
-        <a class="btn btn--line" href="#" data-whats data-msg="Olá! Vim pelo site e quero uma proposta do plano Essencial do EG Intelligence. Somos ___ pessoas no orçamento.">Pedir proposta</a>
-        <ul class="ticks"><li>L.I.P</li><li>Catálogos</li><li>Bônus de Alumicoins por ciclo</li></ul>
+        <h3>BASIC</h3>
+        <p class="plan__price"><b>R$ 100</b><span>por mês</span></p>
+        <p class="plan__for">Para uso inicial</p>
+        <p class="plan__ac"><b>500 AC</b><span>Alumicoins incluídos por mês</span></p>
+        <ul class="ticks"><li>L.I.P, leitura de projetos</li><li>Catálogos inteligentes</li><li>Exportação em Excel e PDF, conforme a ferramenta</li><li>Croqui Render</li><li>Vão / Fachada</li><li>Equalizador de propostas</li><li>Agentes IA</li><li>Acesso à API</li></ul>
+        <p class="plan__sup">Suporte em todos os planos</p>
+        <a class="btn btn--line" href="#" data-contratar data-plano="BASIC">Quero contratar o BASIC</a>
       </article>
       <article class="plan plan--rec">
         <p class="plan__badge">Recomendado</p>
-        <h3>Profissional</h3>
-        <p class="plan__for">Para quem orça, apresenta ao cliente e compra.</p>
-        <a class="btn btn--primary" href="#" data-whats data-msg="Olá! Vim pelo site e quero uma proposta do plano Profissional do EG Intelligence. Somos ___ pessoas no orçamento.">Pedir proposta</a>
-        <ul class="ticks"><li>L.I.P e Catálogos</li><li>Croqui Render</li><li>Equalizador</li><li>Bônus de Alumicoins por ciclo</li></ul>
+        <h3>PRO</h3>
+        <p class="plan__price"><b>R$ 249</b><span>por mês</span></p>
+        <p class="plan__for">Para uso frequente</p>
+        <p class="plan__ac"><b>1.500 AC</b><span>Alumicoins incluídos por mês</span></p>
+        <ul class="ticks"><li>L.I.P, leitura de projetos</li><li>Catálogos inteligentes</li><li>Exportação em Excel e PDF, conforme a ferramenta</li><li>Croqui Render</li><li>Vão / Fachada</li><li>Equalizador de propostas</li><li>Agentes IA</li><li>Acesso à API</li></ul>
+        <p class="plan__sup">Suporte em todos os planos</p>
+        <a class="btn btn--primary" href="#" data-contratar data-plano="PRO">Quero contratar o PRO</a>
       </article>
       <article class="plan">
-        <h3>Completo</h3>
-        <p class="plan__for">Para a operação inteira, com atendimento prioritário.</p>
-        <a class="btn btn--line" href="#" data-whats data-msg="Olá! Vim pelo site e quero uma proposta do plano Completo do EG Intelligence. Somos ___ pessoas no orçamento.">Pedir proposta</a>
-        <ul class="ticks"><li>L.I.P e Catálogos</li><li>Croqui Render e Equalizador</li><li>Vão / Fachada</li><li>Suporte prioritário</li><li>Bônus de Alumicoins por ciclo</li></ul>
+        <h3>MAX</h3>
+        <p class="plan__price"><b>R$ 499</b><span>por mês</span></p>
+        <p class="plan__for">Para uso intensivo</p>
+        <p class="plan__ac"><b>5.000 AC</b><span>Alumicoins incluídos por mês</span></p>
+        <ul class="ticks"><li>L.I.P, leitura de projetos</li><li>Catálogos inteligentes</li><li>Exportação em Excel e PDF, conforme a ferramenta</li><li>Croqui Render</li><li>Vão / Fachada</li><li>Equalizador de propostas</li><li>Agentes IA</li><li>Acesso à API</li></ul>
+        <p class="plan__sup">Suporte em todos os planos</p>
+        <a class="btn btn--line" href="#" data-contratar data-plano="MAX">Quero contratar o MAX</a>
       </article>
     </div>
-    <p class="note">Agentes IA, canais e API são contratados à parte e cobrados pelo consumo de Alumicoins.</p>
+    <div class="plans__note">
+      <b>Uma assinatura. Uma carteira de Alumicoins.</b>
+      <p>Todas as ferramentas liberadas. Execuções consomem AC conforme a funcionalidade. Recargas adicionais por PIX ou cartão. Mesmas condições de acesso em todos os planos.</p>
+    </div>
   </div>
 </section>
 
@@ -500,7 +512,7 @@
       <details><summary>E se a IA errar?</summary><p>Ela vai errar às vezes, e a plataforma foi feita para isso. O L.I.P marca em vermelho e amarelo o que precisa de conferência, como tabela que não bate com o desenho ou leitura incompleta. O Catálogos abre o PDF original ao lado de cada item. O Equalizador mostra cada divergência para você decidir. Nada vai para o orçamento sem passar pelos olhos da sua equipe.</p></details>
       <details><summary>Como a minha empresa começa?</summary><p>Pela demonstração, com um trabalho real seu. Depois, o comercial monta a proposta com as ferramentas que fazem sentido para a sua operação, a conta da empresa é criada e cada pessoa da equipe entra por convite.</p></details>
       <details><summary>Preciso instalar alguma coisa?</summary><p>Não. A plataforma roda no navegador, no computador e no celular, sem servidor na sua empresa.</p></details>
-      <details><summary>Quanto custa?</summary><p>Depende das ferramentas e do tamanho da equipe. Você pode começar só com L.I.P e Catálogos (plano Essencial). O anual sai cerca de 16% mais barato, e o uso de IA é cobrado em Alumicoins, com o custo na tela antes de cada operação.</p></details>
+      <details><summary>Quanto custa?</summary><p>Há três planos, todos com todas as ferramentas: BASIC por R$ 100 por mês, com 500 Alumicoins; PRO por R$ 249, com 1.500; e MAX por R$ 499, com 5.000. Cada execução de IA consome Alumicoins, com o custo na tela antes de rodar, e você pode recarregar por PIX ou cartão.</p></details>
       <details><summary>Os meus projetos e propostas treinam a IA?</summary><p>Não. Os dados ficam isolados por empresa e não são usados para treinar modelos de IA.</p></details>
       <details><summary>Substitui o meu ERP ou o meu CAD?</summary><p>Não. O EG Intelligence não faz desenho técnico, produção, estoque nem fiscal. Ele entrega listas, bases e imagens que entram no seu sistema por Excel, PDF ou API.</p></details>
       <details><summary>Como é a demonstração?</summary><p>Com um trabalho real seu: o PDF de uma obra, três propostas para comparar ou a foto de uma obra. Você diz quanto tempo isso leva hoje, a gente roda na plataforma durante a conversa e você vê o resultado e o custo em Alumicoins.</p></details>
@@ -518,7 +530,7 @@
       <p>Você conta quanto tempo esse trabalho leva na sua empresa. A gente roda o mesmo arquivo no EG Intelligence, na sua frente, e você compara.</p>
     </div>
     <div class="cta__actions">
-      <a class="btn btn--lime btn--lg" href="#" data-whats data-msg="Olá! Vim pelo site e quero contratar o EG Intelligence. Minha empresa é: ">
+      <a class="btn btn--lime btn--lg" href="#" data-contratar>
         <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.8-.2 1.5Z"/></svg>
         Quero contratar
       </a>
@@ -545,7 +557,7 @@
 </footer>
 
 <!-- celular: barra fixa com o CTA principal -->
-<a class="fab" id="fab" href="#" data-whats data-msg="Olá! Vim pelo site e quero contratar o EG Intelligence. Minha empresa é: ">
+<a class="fab" id="fab" href="#" data-contratar>
   <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.8-.2 1.5Z"/></svg>
   Quero contratar
 </a>
@@ -573,7 +585,7 @@
   </form>
 </dialog>
 
-<script src="js/config.js"></script>
-<script src="js/main.js?v=10" defer></script>
+<script src="js/config.js?v=14"></script>
+<script src="js/main.js?v=14" defer></script>
 </body>
 </html>

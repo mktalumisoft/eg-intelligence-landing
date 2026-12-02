@@ -41,17 +41,16 @@
 .hero__tools svg{width:36px;height:36px;padding:8px;border-radius:10px;background:var(--tint);color:var(--blue);margin-bottom:4px}
 .hero__tools b{font-size:16px;line-height:1.2}
 .hero__tools small{font-size:13.5px;line-height:1.4;color:var(--ink-2)}
-.hero__people{display:grid;grid-template-columns:1.15fr 1fr 1fr 1.15fr;gap:14px;margin-top:clamp(28px,3vw,40px);align-items:end;animation:fade 1s var(--ease) .9s both}
+.hero__people{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:clamp(28px,3vw,40px);align-items:stretch;animation:fade 1s var(--ease) .9s both}
 .pp{position:relative;margin:0;border-radius:22px;overflow:hidden;box-shadow:0 30px 60px -34px rgba(19,37,63,.45)}
 .pp img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.2s var(--ease)}
 .pp:hover img{transform:scale(1.04)}
-.pp--1,.pp--4{aspect-ratio:4/4.6}
-.pp--2,.pp--3{aspect-ratio:4/4}
+.pp--1,.pp--2,.pp--3,.pp--4{aspect-ratio:4/4.4}
 .pp--1 img{object-position:35% 50%}
 .pp--2 img{object-position:30% 50%}
 .pp--3 img{object-position:40% 50%}
 .pp--4 img{object-position:45% 50%}
-.pp figcaption{position:absolute;left:12px;right:12px;bottom:12px;display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:14px;background:rgba(255,255,255,.94);font:500 14px/1.3 var(--f);color:var(--navy);box-shadow:0 10px 24px -14px rgba(0,0,0,.4)}
+.pp figcaption{position:absolute;left:12px;right:12px;bottom:12px;display:flex;align-items:center;gap:10px;min-height:58px;padding:10px 12px;border-radius:14px;background:rgba(255,255,255,.94);font:500 14px/1.3 var(--f);color:var(--navy);box-shadow:0 10px 24px -14px rgba(0,0,0,.4)}
 .pp figcaption svg{flex:none;width:28px;height:28px;padding:6px;border-radius:8px;background:var(--navy);color:var(--lime)}
 @media(max-width:1100px){.hero__tools{grid-template-columns:repeat(3,1fr)}.hero__people{grid-template-columns:1fr 1fr}.pp--1,.pp--2,.pp--3,.pp--4{aspect-ratio:4/3.2}}
 @media(max-width:1060px){.hero.hero--people{padding-top:136px}}
@@ -136,3 +135,20 @@ body.ck-open .fab{display:none}
 .ckd__row input:disabled{opacity:.6;cursor:not-allowed}
 .ckd .ck__btns{justify-content:flex-end;margin-top:12px}
 @media(max-width:620px){.ck{left:10px;right:10px;bottom:10px;padding:14px}.ck__btns{width:100%}.ck__btns .btn{flex:1 1 auto}}
+
+/* --- planos (BASIC, PRO, MAX: todos os recursos; muda a franquia de AC) --- */
+.plan h3{font-size:22px;letter-spacing:.06em}
+.plan__price{margin:14px 0 0}
+.plan__price b{display:block;font:700 clamp(38px,3.6vw,48px)/1 var(--f);color:var(--navy);letter-spacing:-.03em}
+.plan__price span{display:block;margin-top:6px;font-size:15px;color:var(--ink-2)}
+.plan .plan__for{min-height:0;margin:10px 0 18px;font-size:16px}
+.plan__ac{margin:0 0 22px;padding:14px 16px;border-radius:14px;background:var(--lime-tint);border:1px solid #e2eaa8}
+.plan__ac b{display:block;font:700 28px/1.1 var(--f);color:var(--lime-deep)}
+.plan__ac span{display:block;margin-top:4px;font-size:14px;color:#55611a}
+.plan .ticks{margin:0 0 18px;gap:10px}
+.plan .ticks li{font-size:15.5px}
+.plan__sup{margin:auto 0 18px;font-size:14.5px;color:var(--ink-2)}
+.plans{align-items:stretch}
+.plans__note{max-width:980px;margin:28px auto 0;padding:20px 24px;border-radius:18px;background:var(--mist);border:1px solid var(--line)}
+.plans__note b{display:block;color:var(--navy);font-size:18px;margin-bottom:6px}
+.plans__note p{margin:0;font-size:16px}
